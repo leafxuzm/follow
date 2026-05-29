@@ -1,0 +1,25 @@
+gmail:
+  email: "yourname@gmail.com"
+  app_password: "xxxx xxxx xxxx xxxx"
+  label: "kernel"               # Gmail 标签名（在 Gmail 网页端建过滤规则自动打标签）
+
+ai:
+  provider: "deepseek"           # deepseek | anthropic
+  api_key: "sk-..."
+  model: "deepseek-chat"         # deepseek-chat (V4.1) | claude-sonnet-4-6
+  # base_url: "https://api.deepseek.com"   # deepseek 默认值，可省略
+
+output:
+  dir: "./output"
+  days: 1
+  max_emails: 200               # 单次拉取上限
+
+obsidian:
+  enabled: true
+  vault_dir: "/Volumes/MacHD1/obsidian/tengshe/follow"
+  subdir: "kernel-report"
+
+evernote:
+  enabled: false
+  import_email: "username.xxxxxx@m.evernote.com"
+  notebook: "内核日报"
